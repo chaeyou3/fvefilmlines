@@ -1,0 +1,98 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+li {
+    list-style: none;
+    text-align: center;
+    width: 80px;
+    height: 250px;
+}
+
+ol {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    writing-mode: vertical-lr;
+}
+
+li:nth-child(1) { transform: rotate(-90deg); }
+li:nth-child(2) { transform: rotate(-85deg); }
+li:nth-child(3) { transform: rotate(-80deg); }
+li:nth-child(4) { transform: rotate(-75deg); }
+li:nth-child(5) { transform: rotate(-70deg); }
+li:nth-child(6) { transform: rotate(-65deg); }
+li:nth-child(7) { transform: rotate(-60deg); }
+li:nth-child(8) { transform: rotate(-55deg); }
+li:nth-child(9) { transform: rotate(-50deg); }
+li:nth-child(10) { transform: rotate(-45deg); }
+li:nth-child(11) { transform: rotate(-40deg); }
+li:nth-child(12) { transform: rotate(-35deg); }
+li:nth-child(13) { transform: rotate(-30deg); }
+li:nth-child(14) { transform: rotate(-25deg); }
+li:nth-child(15) { transform: rotate(-20deg); }
+li:nth-child(16) { transform: rotate(-15deg); }
+li:nth-child(17) { transform: rotate(-10deg); }
+li:nth-child(18) { transform: rotate(-5deg); }
+li:nth-child(19) { transform: rotate(0deg); }
+li:nth-child(20) { transform: rotate(-5deg); }
+li:nth-child(21) { transform: rotate(-10deg); }
+li:nth-child(22) { transform: rotate(-15deg); }
+li:nth-child(23) { transform: rotate(-20deg); }
+li:nth-child(24) { transform: rotate(-25deg); }
+li:nth-child(25) { transform: rotate(-30deg); }
+li:nth-child(26) { transform: rotate(-35deg); }
+li:nth-child(27) { transform: rotate(-40deg); }
+li:nth-child(28) { transform: rotate(-45deg); }
+li:nth-child(29) { transform: rotate(-50deg); }
+li:nth-child(30) { transform: rotate(-55deg); }
+li:nth-child(31) { transform: rotate(-60deg); }
+li:nth-child(32) { transform: rotate(-65deg); }
+li:nth-child(33) { transform: rotate(-70deg); }
+li:nth-child(34) { transform: rotate(-75deg); }
+li:nth-child(35) { transform: rotate(-80deg); }
+li:nth-child(36) { transform: rotate(-85deg); }
+li:nth-child(37) { transform: rotate(-90deg); }
+
+li:nth-child(38) { transform: rotate(-95deg); }
+li:nth-child(39) { transform: rotate(-100deg); }
+li:nth-child(40) { transform: rotate(-105deg); }
+li:nth-child(41) { transform: rotate(-110deg); }
+li:nth-child(42) { transform: rotate(-115deg); }
+li:nth-child(43) { transform: rotate(-120deg); }
+li:nth-child(44) { transform: rotate(-125deg); }
+li:nth-child(45) { transform: rotate(-130deg); }
+
+@media (max-width: 1024px) {
+    li {
+        width: 5vw;
+        height: 20vw;
+        font-size: 1.2vw;
+    }
+}
+
+@media (max-width: 600px) {
+    li {
+        width: 6vw;
+        height: 25vw;
+        font-size: 1.5vw;
+    }
+
+    ol {
+        padding: 2vw 0;
+    }
+}
+
+/* 글자 기본 설정 */
+li span {
+    display: inline-block;
+}
+
+/* 90도를 넘어가는 글자 뒤집기 */
+li:nth-child(n+38) span {
+    transform: rotate(180deg);
+}
